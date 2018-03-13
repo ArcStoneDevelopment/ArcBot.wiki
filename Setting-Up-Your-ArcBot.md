@@ -22,7 +22,7 @@ To set permission levels, execute the following command in your server: `-arcbot
 
 ## TextChannels
 
-The second most important thing that needs to be done is you have to initialize text channels. The bot issues statements into various text channels to keep the appropriate users informed of various situations. The following chart gives the text channel names (the name in the bot's register -- not necissarily the name of the actual discord text channel) registered by the bot and how they are used.
+The second most important thing that needs to be done is you have to initialize text channels. The bot issues statements into various text channels to keep the appropriate users informed of various situations. The following chart gives the text channel names (the name in the bot's register -- not necissarily the name of the actual discord text channel) registered by the bot and how they are used. It is important to note that, although not recommended, multiple channels may be set to the same text channel on discord.
 
 Text Channel Name | Use
 ----------------- | ------
