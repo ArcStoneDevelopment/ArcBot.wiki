@@ -8,8 +8,9 @@ This section outlines the various commands and functionalities offered by ArcBot
 Each command and function is linked to a permission level. The first thing that you should do is link your existing server roles with the desired permission levels. Each permission level has access to a different set of commands -- this list is available in the `commands` section of this document. 
 
 Permission Level Name | Description
------------------------------------
-Owner | 
+--------------------- | ------------
+Owner | This permission level has access to everything in the bot, except management of settings (which is reserved for the guild owner only.)
+--------------------- | -------------
 StaffTeam | 
 Donator | 
 Default | Every role has this permission level on default, you do not have to set any roles to have this permission.
