@@ -1,1 +1,3 @@
-Once you have invited the ArcBot to your guild, there are all kinds of settings that you can change to make the bot do exactly what you need. The following is a simple step-by-step list that you can use to make sure you have all of the correct information sent to the bot.
+# ArcBot
+Thanks for adding ArcBot to your discord server! When you added the bot, your server was registered with all of the default settings. These settings are not recommended for use on their own. Please continue reading the rest of this article to get information about how exactly you can change the ArcBot server settings to fit exactly what you need.
+
