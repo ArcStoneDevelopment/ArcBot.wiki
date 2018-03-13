@@ -22,6 +22,16 @@ To set permission levels, execute the following command in your server: `-arcbot
 
 ## TextChannels
 
+The second most important thing that needs to be done is you have to initialize text channels. The bot issues statements into various text channels to keep the appropriate users informed of various situations. The following chart gives the text channel names (the name in the bot's register -- not necissarily the name of the actual discord text channel) registered by the bot and how they are used.
+
+Text Channel Name | Use
+----------------- | ------
+spam | The spam channel is used to send level changes and other various messages that are generally unimportant.
+log | The channel used to log all commands and actions taken by the bot. This channel will be sent a large amount of messages which are related to the command use of users. Take care as to who may view this channel.
+report | The channel used to publish user/staff reports from the `report` function. This channel should be reserved to staff only.
+appeal | The channel used to publish ban appeals from the `appeal` function. This channel should be reserved to staff only.
+apply | The channel used to publish staff applications from the `apply` function. This channel should be reserved to users that are involved in the staff acceptance process.
+
 ## Commands
 
 ## Functions
