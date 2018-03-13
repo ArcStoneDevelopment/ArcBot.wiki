@@ -14,6 +14,10 @@ StaffTeam | This permission level has access to view other player data, execute 
 Donator | As of now, nothing has been planned for use of this role. You may assign it if you wish, but it does nothing.
 Default | Every role has this permission level on default, you do not have to set any roles to have this permission.
 
+To set permission levels, execute the following command in your server: `-arcbot permission [permission level] [@role]`
+ * Make sure the `[permission level]` is a permission name from the table above.
+ * Make sure the `[@role]` is the discord mention to an existing role on your server.
+
 ## TextChannels
 
 ## Commands
