@@ -4,6 +4,8 @@ Thanks for adding ArcBot to your discord server! When you added the bot, your se
 # Settings
 This section outlines the various commands and functionalities offered by ArcBot and describes the methods by which you, as a discord server owner, can change these settings to fit your needs. Please read the sections carefully before making any changes as changes may have unintended consequences.
 
+At any time, if you wish to see the current settings for your server, you may enter `-arcbot`.
+
 ## Permissions
 Each command and function is linked to a permission level. The first thing that you should do is link your existing server roles with the desired permission levels. Each permission level has access to a different set of commands -- this list is available in the `commands` section of this document. Each permission level has access to its own set of commands as well as all of the commands of the permission levels below it. As such, it is only necessary to set the highest desired permission level.
 
