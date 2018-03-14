@@ -66,3 +66,6 @@ arcbot | `-arcbot command [command name] [enable/disable]` | Server Owner | Enab
 arcbot | `-arcbot function [function name] [enable/disable]` | Server Owner | Enable or disable a function with the given name.
 arcbot | `-arcbot permission [permission level] [@role]` | Server Owner | Assign permissions to a particular role.
 arcbot | `-arcbot textchannel [name]` | Server Owner | Designate the current text channel as the channel for a particular use.
+level | `-level` | Default | See your own level stats.
+level | `-level [@user]` | Default | See another player's level stats.
+level | `-level leaderboard` | Default | See the stats of the top ten level users.
