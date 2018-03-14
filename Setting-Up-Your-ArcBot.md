@@ -35,9 +35,17 @@ apply | The channel used to publish staff applications from the `apply` function
 To initialize TextChannels, send the following command in the channel that you wish to initialize to the given name. `-arcbot textchannel [name]`
  * The `name` should be one of the names from the table above.
 
+## Functions
+
+What makes ArcBot different from all the other bots on discord is the function system. If you can understand how this system works, you understand ArcBot (and why we made it). Each function allows users to send perfectly formatted messages straight to the staff team through a private message system. By default, all functions are enabled; however, you are free to enable/disable functions as you see fit. The table below outlines each function's name, use and dependent commands. Bear in mind, turning off a function will also disable the commands that accompany it. You cannot disable the `discord` function, as this would disable commands entirely.
+
+Function Name | Use | Commands
+------------- | --- | --------
+level | This function is the classic chat level system. Each user receives 1-20 points per message every 30 seconds. A leaderboard and individual level checking is available. | `-level`, `-leveledit`
+
 ## Commands
 
-As with all discord bots, commands are a primary method to interface with the bot. Each command has various sub-commands and each sub-command has its own usages, syntax and permissions. The table below lists command syntaxes, descriptions and permission levels for each sub-command. Feel free to reference this table when deciding which roles receive which permission levels. 
+As with all discord bots, commands are a primary method to interface with the bot. Each command has various sub-commands and each sub-command has its own usages, syntax and permissions. The table below lists command syntaxes, descriptions and permission levels for each sub-command. Feel free to reference this table when deciding which roles receive which permission levels. Remember, if a function is disabled, the accompanying commands are disabled with it. Furthermore, you are not permitted to disable the `-arcbot` command, as this would remove your ability to change settings on the bot.
 
 Main Command | Sub-Command Syntax | Permission Level | Description
 ------------ | ------------------ | ---------------- | ----------------
@@ -45,6 +53,3 @@ Main Command | Sub-Command Syntax | Permission Level | Description
 `-arcbot` | `-arcbot function [function name] [enable/disable]` | Discord server owner ONLY (no permission level) | Enable or disable a function with the given name.
 `-arcbot` | `-arcbot permission [permission level] [@role]` | Discord server owner ONLY (no permission level) | Assign permissions to a particular role.
 `-arcbot` | `-arcbot textchannel [name]` | Discord server owner ONLY (no permission level) | Designate the current text channel as the channel for a particular use.
-
-
-## Functions
