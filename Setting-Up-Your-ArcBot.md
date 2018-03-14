@@ -52,8 +52,8 @@ As with all discord bots, commands are a primary method to interface with the bo
 
 Command Invoke Key | Command Syntax | Permission Level | Description
 ------------ | ------------------ | ---------------- | ----------------
-`-arcbot` | `-arcbot` | Discord server owner ONLY (no permission level) | See the current settings for your server.
-`-arcbot` | `-arcbot command [command name] [enable/disable]` | Discord server owner ONLY (no permission level) | Enable or disable the command with the given invoke key.
-`-arcbot` | `-arcbot function [function name] [enable/disable]` | Discord server owner ONLY (no permission level) | Enable or disable a function with the given name.
-`-arcbot` | `-arcbot permission [permission level] [@role]` | Discord server owner ONLY (no permission level) | Assign permissions to a particular role.
-`-arcbot` | `-arcbot textchannel [name]` | Discord server owner ONLY (no permission level) | Designate the current text channel as the channel for a particular use.
+arcbot | `-arcbot` | Discord server owner ONLY (no permission level) | See the current settings for your server.
+arcbot | `-arcbot command [command name] [enable/disable]` | Discord server owner ONLY (no permission level) | Enable or disable the command with the given invoke key.
+arcbot | `-arcbot function [function name] [enable/disable]` | Discord server owner ONLY (no permission level) | Enable or disable a function with the given name.
+arcbot | `-arcbot permission [permission level] [@role]` | Discord server owner ONLY (no permission level) | Assign permissions to a particular role.
+arcbot | `-arcbot textchannel [name]` | Discord server owner ONLY (no permission level) | Designate the current text channel as the channel for a particular use.
