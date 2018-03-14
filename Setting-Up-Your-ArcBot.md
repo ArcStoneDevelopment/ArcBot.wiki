@@ -11,6 +11,7 @@ Each command and function is linked to a permission level. The first thing that 
 
 Permission Level Name | Description
 --------------------- | ------------
+Server Owner | This permission level is only available to the single user that owns the discord server. This permission level **cannot** be changed/edited, except by full transfer of discord server ownership.
 Owner | This permission level has access to everything in the bot, except management of settings (which is reserved for the guild owner only.)
 StaffTeam | This permission level has access to view other player data, execute staff commands and issue the majority of commands to the bot.
 Donator | As of now, nothing has been planned for use of this role. You may assign it if you wish, but it does nothing.
