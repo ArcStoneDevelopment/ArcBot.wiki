@@ -41,7 +41,10 @@ What makes ArcBot different from all the other bots on discord is the function s
 
 Function Name | Use | Commands
 ------------- | --- | --------
+appeal | This function allows users to submit ban appeals by answering questions that the bot asks over private message. | `-appeal`
+apply | This function allows users to apply for staff through the bot. Questions are asked over private message and responses are recorded. | `-apply`
 level | This function is the classic chat level system. Each user receives 1-20 points per message every 30 seconds. A leaderboard and individual level checking is available. | `-level`, `-leveledit`
+report | This function is a user reporting system. Users of this function may report users/staff members for breaking rules through private messages. | `-report`
 
 ## Commands
 
