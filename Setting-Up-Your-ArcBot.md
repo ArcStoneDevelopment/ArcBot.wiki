@@ -32,6 +32,9 @@ report | The channel used to publish user/staff reports from the `report` functi
 appeal | The channel used to publish ban appeals from the `appeal` function. This channel should be reserved to staff only.
 apply | The channel used to publish staff applications from the `apply` function. This channel should be reserved to users that are involved in the staff acceptance process.
 
+To initialize TextChannels, send the following command in the channel that you wish to initialize to the given name. `-arcbot textchannel [name]`
+ * The `name` should be one of the names from the table above.
+
 ## Commands
 
 ## Functions
