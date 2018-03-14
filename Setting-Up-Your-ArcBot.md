@@ -37,4 +37,10 @@ To initialize TextChannels, send the following command in the channel that you w
 
 ## Commands
 
+As with all discord bots, commands are a primary method to interface with the bot. Each command has various sub-commands and each sub-command has its own usages, syntax and permissions. The table below lists command syntaxes, descriptions and permission levels for each sub-command. Feel free to reference this table when deciding which roles receive which permission levels. 
+
+Main Command | Sub-Command Syntax | Permission Level | Description
+-------------------------------------------------------------------
+`-arcbot` | `-arcbot permission [permission name] [@role]` | Discord server owner ONLY (no permission required) | Assign permissions to a particular role.
+
 ## Functions
