@@ -47,9 +47,17 @@ apply | This function is a staff application system. Users of this function may 
 level | This function is the classic chat level system. Each user receives 1-20 points per message every 30 seconds. A leaderboard and individual level checking is available. | `level`, `leveledit`
 report | This function is a user reporting system. Users of this function may submit reports through private messages. These reports are recorded and stored for use by the staff team. | `report`
 
+To enable/disable a function, and all of its accompanying commands, execute the following command: `-arcbot function [function name] [enable/disable]`
+ * Where `[function name]` is a name from the above table.
+ * Where `[enable/disable]` is one or the other.
+
 ## Commands
 
 As with all discord bots, commands are a primary method to interface with the bot. Each command has various sub-commands and each sub-command has its own usages, syntax and permissions. The table below lists command syntaxes, descriptions and permission levels for each sub-command. Feel free to reference this table when deciding which roles receive which permission levels. Remember, if a function is disabled, the accompanying commands are disabled with it. Furthermore, you are not permitted to disable the `-arcbot` command, as this would remove your ability to change settings on the bot.
+
+To change the status of a command, execute the following command: `-arcbot command [command name] [enable/disable]`
+ * Where `[command name]` is an invoke key from the following table.
+ * Where `[enable/disable]` is one or the other.
 
 Command Invoke Key | Command Syntax | Permission Level | Description
 ------------ | ------------------ | ---------------- | ----------------
