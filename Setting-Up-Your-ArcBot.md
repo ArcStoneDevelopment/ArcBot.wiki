@@ -50,9 +50,9 @@ report | This function is a user reporting system. Users of this function may re
 
 As with all discord bots, commands are a primary method to interface with the bot. Each command has various sub-commands and each sub-command has its own usages, syntax and permissions. The table below lists command syntaxes, descriptions and permission levels for each sub-command. Feel free to reference this table when deciding which roles receive which permission levels. Remember, if a function is disabled, the accompanying commands are disabled with it. Furthermore, you are not permitted to disable the `-arcbot` command, as this would remove your ability to change settings on the bot.
 
-Main Command | Sub-Command Syntax | Permission Level | Description
+Command Invoke Key | Command Syntax | Permission Level | Description
 ------------ | ------------------ | ---------------- | ----------------
-`-arcbot` | [NONE] | Discord server owner ONLY (no permission level) | See the current settings for your server.
+`-arcbot` | `-arcbot` | Discord server owner ONLY (no permission level) | See the current settings for your server.
 `-arcbot` | `-arcbot command [command name] [enable/disable]` | Discord server owner ONLY (no permission level) | Enable or disable the command with the given invoke key.
 `-arcbot` | `-arcbot function [function name] [enable/disable]` | Discord server owner ONLY (no permission level) | Enable or disable a function with the given name.
 `-arcbot` | `-arcbot permission [permission level] [@role]` | Discord server owner ONLY (no permission level) | Assign permissions to a particular role.
