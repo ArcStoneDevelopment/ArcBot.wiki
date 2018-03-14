@@ -41,6 +41,7 @@ As with all discord bots, commands are a primary method to interface with the bo
 
 Main Command | Sub-Command Syntax | Permission Level | Description
 -------------------------------------------------------------------
-`-arcbot` | `-arcbot permission [permission name] [@role]` | Discord server owner ONLY (no permission required) | Assign permissions to a particular role.
+-arcbot | -arcbot permission [permission name] [@role] | Discord server owner ONLY (no permission required) | Assign permissions to a particular role.
+
 
 ## Functions
