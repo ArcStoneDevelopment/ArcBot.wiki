@@ -40,7 +40,7 @@ To initialize TextChannels, send the following command in the channel that you w
 
 What makes ArcBot different from all the other bots on discord is the function system. If you can understand how this system works, you understand ArcBot (and why we made it). Each function allows users to send perfectly formatted messages straight to the staff team through a private message system. By default, all functions are enabled; however, you are free to enable/disable functions as you see fit. The table below outlines each function's name, use and dependent commands. Bear in mind, turning off a function will also disable the commands that accompany it. You cannot disable the `discord` function, as this would disable commands entirely.
 
-Function Name | Use | Commands
+Function Name | Use | Related Commands
 ------------- | --- | --------
 appeal | This function is a ban appeal system. Users of this function may submit ban appeals through private messages. These appeals are recorded and stored for use by the staff team. | `-appeal`
 apply | This function is a staff application system. Users of this function may submit staff applications through private messages. These applications are recorded and stored for use by the staff team. | `-apply`
