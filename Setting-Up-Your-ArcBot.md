@@ -59,4 +59,4 @@ To change the status of a command, execute the following command: `-arcbot comma
  * Where `[command name]` is an invoke key from the following table.
  * Where `[enable/disable]` is one or the other.
 
-The table of commands got a little long. Check it out here.
+The table of commands got a little long. Check it out [here](https://github.com/ArcStoneDevelopment/ArcBot/wiki/Command-List).
