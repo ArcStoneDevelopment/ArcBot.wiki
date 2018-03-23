@@ -6,7 +6,8 @@ Throughout all of ArcBot, standard **Java** syntax is used (Not C++). Your code 
 ```java
 /**
  * JavaDoc comments are required on all methods. (Public and Private)
- * You don't have to be excessive, but commenting should be detailed and explain all that the method does.
+ * You don't have to be excessive, but commenting should be detailed and 
+ * explain all that the method does.
  */
 public static void main(String[] args) {
     try {
