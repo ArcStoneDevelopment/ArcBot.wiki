@@ -33,6 +33,7 @@ Functions are also crucial to the special nature of this discord bot. If you are
  - Add ArrayLists to handle the function objects in various status to the `Server` class. This should come also with proper methods for accessing, adding, moving and removing these functions.
  - A proper private message handler to coordinate propagation of the Function object.
  - Proper command(s) for staff to handle the function objects through discord.
+
 Please make sure that you are not creating functions that are unecessarily complex for the end user. We try to keep this bot as clean and concise as possible for our users. The private message system should have a conversational feel and should be very straight forward.
 
 # Language Preferences
