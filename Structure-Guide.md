@@ -32,6 +32,8 @@ Functions are also crucial to the special nature of this discord bot. If you are
  - Have the proper `FunctionStatus` enum.
  - Add ArrayLists to handle the function objects in various status to the `Server` class. This should come also with proper methods for accessing, adding, moving and removing these functions.
  - A proper private message handler to coordinate propagation of the Function object.
+ - Proper command(s) for staff to handle the function objects through discord.
+Please make sure that you are not creating functions that are unecessarily complex for the end user. We try to keep this bot as clean and concise as possible for our users. The private message system should have a conversational feel and should be very straight forward.
 
 # Language Preferences
 The ArcBot design team has kept the JVM in mind when building ArcBot. Any languages used in this project are expected to run on the Java 9 JVM. Kotlin set to Java 8 is compatible with the Java 9 JVM. Do not add any other languages to this project without consultation of the head project designer. Use of Kotlin vs Java has been chosen in particular packages of the bot to allow for the easiest most concise syntax to achieve the desired end.
